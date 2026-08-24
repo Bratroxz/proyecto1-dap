@@ -126,10 +126,10 @@ export default function DashboardTareas() {
           <nav className="flex items-center gap-6 text-sm font-medium text-slate-300">
             <Link href="/dashboard" className="hover:text-white transition">Home</Link>
             <Link href="/dashboard" className="text-white border-b-2 border-blue-500 pb-0.5 font-bold">Dashboard</Link>
-            <Link href="/dashboard" className="hover:text-white transition">Perfil</Link>
-            <Link href="/dashboard" className="hover:text-white transition">Proyectos</Link>
+            <Link href="/perfil" className="hover:text-white transition">Perfil</Link>
+            <Link href="/proyectos" className="hover:text-white transition">Proyectos</Link>
             <Link href="/dashboard" className="hover:text-white transition">Tareas</Link>
-            <Link href="/dashboard" className="hover:text-white transition">Usuarios</Link>
+            <Link href="/usuarios" className="hover:text-white transition">Usuarios</Link>
           </nav>
 
           {/* Botón Salir / Logout */}
